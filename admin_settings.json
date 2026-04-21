@@ -1,0 +1,7 @@
+{
+  "games": {
+    "plinko": {
+      "enabled": true
+    }
+  }
+}

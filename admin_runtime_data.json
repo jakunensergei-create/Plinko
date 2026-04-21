@@ -1,0 +1,71 @@
+{
+  "promos": [
+    {
+      "code": "SMOKE_1776467529",
+      "activations": 1,
+      "stars": 1,
+      "ton": 0.0,
+      "used": 0,
+      "active": false,
+      "users": [],
+      "created_at": 1776467529,
+      "created_by": 1194564653
+    }
+  ],
+  "moderation": [
+    {
+      "user_id": 1194564653,
+      "created_at": 1776467530,
+      "reason": "smoke_restore",
+      "banned": false,
+      "withdraw_blocked": false,
+      "auto_withdraw_blocked": false,
+      "deposit_blocked": false,
+      "play_blocked": false,
+      "updated_at": 1776467530,
+      "updated_by": 1194564653
+    }
+  ],
+  "gifts_log": [],
+  "tasks": [
+    {
+      "id": "task_4bf60b6cbf",
+      "created_at": 1776467530,
+      "users": [],
+      "title": "SMOKE TASK 1776467530",
+      "description": "smoke",
+      "channel": "@telegram",
+      "link": "https://t.me/telegram",
+      "reward_ton": 0.001,
+      "active": false,
+      "type": "subscription",
+      "updated_at": 1776467530,
+      "updated_by": 1194564653
+    }
+  ],
+  "task_claims": [],
+  "tournaments": [
+    {
+      "id": "tour_b17011844b",
+      "created_at": 1776467530,
+      "title": "SMOKE TOUR 1776467530",
+      "description": "smoke",
+      "games": [
+        "plinko"
+      ],
+      "starts_at": 1776467470,
+      "ends_at": 1776471130,
+      "active": false,
+      "status": "paused",
+      "prizes": {
+        "1": "",
+        "2": "",
+        "3": ""
+      },
+      "updated_at": 1776467530,
+      "updated_by": 1194564653,
+      "finalized_at": 0,
+      "winners": []
+    }
+  ]
+}
